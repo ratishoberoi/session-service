@@ -1,0 +1,14 @@
+venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.git
+.gitignore
+.vscode
+node_modules
+dist
+build
+alembic/versions/__pycache__
